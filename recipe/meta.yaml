@@ -1,5 +1,5 @@
 {% set name = "enaml-extensions" %}
-{% set version = "0.7.1" %}
+{% set version = "0.7.2" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name | replace('-', '_') }}-{{ version }}.tar.gz
-  sha256: b84e9404da25fafed243497942c99ee0e872ecb70f5995e20c2d4a12bb6d2da3
+  sha256: 71fbb066048fc0decce473c5439d09f86eaf5d656c7f4ee5d3ef1566d4bc10d5
 
 build:
   number: 0
